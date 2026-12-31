@@ -20,6 +20,10 @@
 		<data>
 		Io1gPebSHBW0b8fhkSuMBsFDDig=
 		</data>
+		<key>AlQalamQuranMajeedWeb.ttf</key>
+		<data>
+		luGeFieFZ/dusfCbjVb/eQc+ofM=
+		</data>
 		<key>AlQuranVC.nib</key>
 		<data>
 		WcrOtkssjCyi35OFlvrIfxXNGvY=
@@ -32,13 +36,21 @@
 		<data>
 		f9bNolzEVNHGRjk3lhlTVUkFnBM=
 		</data>
+		<key>Allah99namesCell.nib</key>
+		<data>
+		FOvvQ9vb2lLnkv6IwY/o0p/KIvc=
+		</data>
+		<key>AllahNameCard.nib</key>
+		<data>
+		ARDw7n/mnHvIyiifmUmezjrzYEo=
+		</data>
 		<key>AllahNamesHeader.nib</key>
 		<data>
 		yzfd9+x+QXMwM1gBzmJFDwAE5R4=
 		</data>
 		<key>Assets.car</key>
 		<data>
-		PzYfmVoKHIu955b0xuk1HfQtHpY=
+		aPllowslCkiu+3K4xu3vAEhXBDY=
 		</data>
 		<key>AutoRenewOffCell.nib</key>
 		<data>
@@ -267,6 +279,10 @@
 		<key>EventCell.nib</key>
 		<data>
 		2SVsXs1YWyGHoRXlPn7O7URpJy8=
+		</data>
+		<key>ExistingTrialUserVC.nib</key>
+		<data>
+		7xIGMz07SPd2MwUi1JXadroeL1g=
 		</data>
 		<key>FajayelMasayelDetails.nib</key>
 		<data>
@@ -518,7 +534,7 @@
 		</data>
 		<key>Headers/DeenIslamSDK-Swift.h</key>
 		<data>
-		oymKxVtijdSz936oHYIYAPxVcrA=
+		DFphcGM1MmoCG19HbmDqKdPNwjQ=
 		</data>
 		<key>Headers/DeenIslamSDK.h</key>
 		<data>
@@ -642,7 +658,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		13uWh8SD2fTHF0giYgXMNHAQjt4=
+		K/3dqwEnEIC1AQ4H1aVUUezC2AA=
+		</data>
+		<key>Inter-Italic-VariableFont_opsz,wght.ttf</key>
+		<data>
+		gcyhnNAdvP6jgm4CzBSR/3QjwrE=
+		</data>
+		<key>Inter-VariableFont_opsz,wght.ttf</key>
+		<data>
+		7lwuIv/t3vxDPJqkx2d5u3OlxoI=
 		</data>
 		<key>IslamicBookCategoryVC.nib</key>
 		<data>
@@ -691,6 +715,10 @@
 		<key>IslamicEventVC.nib</key>
 		<data>
 		7b2m8JfukPVV8zJ3Mdr1m467k9A=
+		</data>
+		<key>IslamicJiggeshaVC.nib</key>
+		<data>
+		RAixM/SqqEhw44sFhdSjZCGSSxQ=
 		</data>
 		<key>IslamicLearningPlayerVC.nib</key>
 		<data>
@@ -774,23 +802,23 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		YTzJc2hvAsp7oShrvxgyWPwfnfQ=
+		EaGeb9n/JM5sw6kv+EjNUV63Rcg=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		YQ+s7n2TKvizTXLVwSckdeRt5+w=
+		dFj2gBseQSHFTCISp++qWz3EIpQ=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		OzOSolWPQNs3GuzwTiU5nV9NAzA=
+		5RROCXf7sXlzyHrmbXUsGTuOZtU=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		YQ+s7n2TKvizTXLVwSckdeRt5+w=
+		dFj2gBseQSHFTCISp++qWz3EIpQ=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		KMjG43x1k8E4xxHjxqB8j5FNSXE=
+		yVv6AfDVpYPnhbWpJf3PfrXfav0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -811,6 +839,10 @@
 		<key>MunajatDetailsVC.nib</key>
 		<data>
 		kpF1mb4Bg+0faQEbcdOpIzBLA5s=
+		</data>
+		<key>MyReferralsVC.nib</key>
+		<data>
+		7xIGMz07SPd2MwUi1JXadroeL1g=
 		</data>
 		<key>NamazLearning.nib</key>
 		<data>
@@ -883,6 +915,10 @@
 		<key>NewNamesDetailsVc.nib</key>
 		<data>
 		qSR5wpUybisOK43GDGt4rYOrP/U=
+		</data>
+		<key>NotoSerifBengali-VariableFont_wdth,wght.ttf</key>
+		<data>
+		bnfZ6QKfm0nf66kK4h/MN5IL9hs=
 		</data>
 		<key>OnlineHutCell.nib</key>
 		<data>
@@ -1200,6 +1236,10 @@
 		<data>
 		kaBhn0RqXk4yNRlGdGPRUqub6Do=
 		</data>
+		<key>ReferAndEarnVC.nib</key>
+		<data>
+		7xIGMz07SPd2MwUi1JXadroeL1g=
+		</data>
 		<key>ResponsibilityVC.nib</key>
 		<data>
 		pUB8Dfi9YnDSGe9WfjIyqM0mI+0=
@@ -1236,6 +1276,10 @@
 		<data>
 		4U+yDER2hmtmkU0Y2+sjlHoxFZo=
 		</data>
+		<key>StartFreeTrialVC.nib</key>
+		<data>
+		7xIGMz07SPd2MwUi1JXadroeL1g=
+		</data>
 		<key>SubscribeFilterCell.nib</key>
 		<data>
 		4N56og3a6Y9VrfzXikEYhyBqiAk=
@@ -1263,6 +1307,10 @@
 		<key>SuraVC.nib</key>
 		<data>
 		AfrmMO6toKdcuj83jzpNanU+/Zc=
+		</data>
+		<key>SurahNameEjazahstyle-Regular.otf</key>
+		<data>
+		6uyQ4H1QJv0DwhBfCuJ4TVrxzJI=
 		</data>
 		<key>SwipeCell.nib</key>
 		<data>
@@ -1308,10 +1356,6 @@
 		<data>
 		PNLoqvX5xeMlRGsO67ZqoWC4iGc=
 		</data>
-		<key>TestCell.nib</key>
-		<data>
-		MGU9Jr/MIb+96jgNvjUG5BhRDms=
-		</data>
 		<key>TextCell.nib</key>
 		<data>
 		C1R16DWxuZyk7NnyoUhTMUfnU2w=
@@ -1331,6 +1375,38 @@
 		<key>TodaysDuaVC.nib</key>
 		<data>
 		/68uaMOjbss2gXkvVnT2SJEveT0=
+		</data>
+		<key>TrialActiveVC.nib</key>
+		<data>
+		7xIGMz07SPd2MwUi1JXadroeL1g=
+		</data>
+		<key>UNBangla-Bold.ttf</key>
+		<data>
+		uOzDOAvt2kbmLJUW8yYqtv71Wk4=
+		</data>
+		<key>UNBangla-BoldItalic.ttf</key>
+		<data>
+		AL5HpJB7H0BPT3Z/bM7Dv0/DAOU=
+		</data>
+		<key>UNBangla-Regular.ttf</key>
+		<data>
+		085AFei+FkzK5vZ+eonbQyz3U/Q=
+		</data>
+		<key>UNBangla-RegularItalic.ttf</key>
+		<data>
+		wTwzodkklGeIv6zq3Di5ugkr9k8=
+		</data>
+		<key>UNBangla-Thin.ttf</key>
+		<data>
+		xvf8Ch/U2eDemJwpmEuE3hnlnJU=
+		</data>
+		<key>UNBangla-ThinItalic.ttf</key>
+		<data>
+		EtHjQn128Bswjjex47D7KB9teQQ=
+		</data>
+		<key>UNBanglaOutline-Bold.ttf</key>
+		<data>
+		Kh0Aa6S18yMHCoJpIuYyON57AXM=
 		</data>
 		<key>UpcomingEventCell.nib</key>
 		<data>
@@ -1460,7 +1536,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			u4mB9VtY4fKDCR4E67gXTdHCS/0=
+			EuaIAXaoF1lKmPnJbUF6tDPl+H8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1481,11 +1557,19 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			8PIU2WIOyOGyPI5ASxwJFfneuLw=
+			xz6f1DT7JeomUHmaVtpY8nOg4dI=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>fasting.json</key>
+		<data>
+		yWYbAJB5DS5a+nGaDRtYBdkF028=
+		</data>
+		<key>iftar.json</key>
+		<data>
+		4m72ajVl31zKkF7niVAiVjrG7kY=
+		</data>
 		<key>ijtemaLiveCell.nib</key>
 		<data>
 		0xz19wb5XHVxX+5DcWZBiU0En4M=
@@ -1538,6 +1622,10 @@
 		<data>
 		EXRtPUhaQQYPqthcEa4g7ORSReo=
 		</data>
+		<key>seheri.json</key>
+		<data>
+		upNbQKGCRB2MpCBrmH8gxhJ0Hkw=
+		</data>
 		<key>weeklyLeaderBoardCell.nib</key>
 		<data>
 		MzeqUp3M+9U0e3aBaQwezOwXj4Q=
@@ -1577,6 +1665,13 @@
 			0loxFQE+580mS47AbQ0se2CvS58tP12qevU6gYKSfDA=
 			</data>
 		</dict>
+		<key>AlQalamQuranMajeedWeb.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			JRl9clTq48RJ1jf10WLCBSUr6FS03C5uset0brDEdjM=
+			</data>
+		</dict>
 		<key>AlQuranVC.nib</key>
 		<dict>
 			<key>hash2</key>
@@ -1598,6 +1693,20 @@
 			z56CA7ciX1CYAbwsnoeN8w/YC+IINjvYP1g+4kVDGLs=
 			</data>
 		</dict>
+		<key>Allah99namesCell.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			V4SADmNmdc7Dk+oLPdvW+9OXZ/+CS31jnV7mX0UQSHY=
+			</data>
+		</dict>
+		<key>AllahNameCard.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZbFEIdtOl0OeApokHQmfP3J1iHE0+A764QP3HY78x2A=
+			</data>
+		</dict>
 		<key>AllahNamesHeader.nib</key>
 		<dict>
 			<key>hash2</key>
@@ -1609,7 +1718,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bJtJmXSekljgaZ7meeZLiO9Qu+OjwZTuJs8aW/u1I70=
+			2q2ImwluS7aIvQWucllyU9VKs/bZDuzfgU0EypnnwPY=
 			</data>
 		</dict>
 		<key>AutoRenewOffCell.nib</key>
@@ -2009,6 +2118,13 @@
 			<key>hash2</key>
 			<data>
 			MIb9Hu404GD317396vkC47v/0H80pUdN1YvUZT1lzAo=
+			</data>
+		</dict>
+		<key>ExistingTrialUserVC.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n/qTu+2QlQ0m4n67kZdCte0faNb2B5POE+6He/hy6fg=
 			</data>
 		</dict>
 		<key>FajayelMasayelDetails.nib</key>
@@ -2449,7 +2565,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			glY5xZUFDuCW6sanIkJwDuO+h5brrpOuENoSAmXDgig=
+			L/tpi1cZovIwUGkvC4eZNfB1fzVfjEC8UZ5VzhsOBak=
 			</data>
 		</dict>
 		<key>Headers/DeenIslamSDK.h</key>
@@ -2662,6 +2778,20 @@
 			eZhRDKELS2CgFD0osju5CqUZmRYnaEiJh00eaODvnoo=
 			</data>
 		</dict>
+		<key>Inter-Italic-VariableFont_opsz,wght.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YTb3M3L+3De4D9Go7D4hc0Bz/xc3bzZycY8YZ3lnLno=
+			</data>
+		</dict>
+		<key>Inter-VariableFont_opsz,wght.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			C+I5nqkl8fg/+XR2R2HamGDsUHQu0ppdTB/9DFx6w6g=
+			</data>
+		</dict>
 		<key>IslamicBookCategoryVC.nib</key>
 		<dict>
 			<key>hash2</key>
@@ -2744,6 +2874,13 @@
 			<key>hash2</key>
 			<data>
 			M/6rSKVvfsDmavtHqUopE0G6qLe7Y1XG+3y3wdy4SIQ=
+			</data>
+		</dict>
+		<key>IslamicJiggeshaVC.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			RtNUPjUdfyYC58x8fU77MTwdhs8wQ/UJvtydiY/BKcI=
 			</data>
 		</dict>
 		<key>IslamicLearningPlayerVC.nib</key>
@@ -2890,35 +3027,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			26Hdce7N6wCs5JCbhY4HuUpMq7VSeE+LbpInxn9GMvs=
+			l226lWsnkLZTpv5Tdxj6dOyhDzUB1ttupAvlz3JP9Iw=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BQZqlpTd4Amunqg1mCe9R5eO1a3ENbyv/nTnONMPWF0=
+			M2n86+nahETImYCTDW6i9p4ehw8BG3I++JZkubMQN78=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WrE8uDepC1GbT9lfiXq06ti/96yi+HystJjCj78f4Jw=
+			iq4tOgrJTWfrrRI6jVZRlAGH2d+pphBnVpxQeIvmUpg=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BQZqlpTd4Amunqg1mCe9R5eO1a3ENbyv/nTnONMPWF0=
+			M2n86+nahETImYCTDW6i9p4ehw8BG3I++JZkubMQN78=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wRVjtjTzNmnYDo2gp81s4UOzpXhQiyx6FyJ+aAfTM5o=
+			UNA0wrb0VjAbdXPnptysPShn71W200EurkuRxGlRGIQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -2954,6 +3091,13 @@
 			<key>hash2</key>
 			<data>
 			rSTC83Mur8ubjKUiNi5l7SxWFJrB61KkoI55Sf+7ucQ=
+			</data>
+		</dict>
+		<key>MyReferralsVC.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n/qTu+2QlQ0m4n67kZdCte0faNb2B5POE+6He/hy6fg=
 			</data>
 		</dict>
 		<key>NamazLearning.nib</key>
@@ -3080,6 +3224,13 @@
 			<key>hash2</key>
 			<data>
 			w3IFvX9+zTJ0WwiFNY1fE9C1/7YhV/awuuW5hirDYbE=
+			</data>
+		</dict>
+		<key>NotoSerifBengali-VariableFont_wdth,wght.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EzxyxWR9wpdV0JH5dB+FX4y4tUmbU5WZhDdYOuJCgNA=
 			</data>
 		</dict>
 		<key>OnlineHutCell.nib</key>
@@ -3635,6 +3786,13 @@
 			ch16NQw6R2wftiAW1JT/Fs24j3IL+nQxovF/l05+ka4=
 			</data>
 		</dict>
+		<key>ReferAndEarnVC.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n/qTu+2QlQ0m4n67kZdCte0faNb2B5POE+6He/hy6fg=
+			</data>
+		</dict>
 		<key>ResponsibilityVC.nib</key>
 		<dict>
 			<key>hash2</key>
@@ -3698,6 +3856,13 @@
 			hzg/XxbC0FJalcsMNm0HmWc+QZRt5iNvuQMb/bdElDk=
 			</data>
 		</dict>
+		<key>StartFreeTrialVC.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n/qTu+2QlQ0m4n67kZdCte0faNb2B5POE+6He/hy6fg=
+			</data>
+		</dict>
 		<key>SubscribeFilterCell.nib</key>
 		<dict>
 			<key>hash2</key>
@@ -3745,6 +3910,13 @@
 			<key>hash2</key>
 			<data>
 			hWwmt0GTZ9A6czheJHaVERwtPg0mGFCi/yMOStAiDj4=
+			</data>
+		</dict>
+		<key>SurahNameEjazahstyle-Regular.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			j+fOpJjCflEnPoQE67AGt4g6/+A0W55+wgVTCSz+y1A=
 			</data>
 		</dict>
 		<key>SwipeCell.nib</key>
@@ -3824,13 +3996,6 @@
 			S6en2omfItPvzSxAd5SidNHCtn1d5CIQ+8rZVabAE1I=
 			</data>
 		</dict>
-		<key>TestCell.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			w2qPp/55s96zrAFlyaBBr1N24pBueEi5MPcYqmP5EXk=
-			</data>
-		</dict>
 		<key>TextCell.nib</key>
 		<dict>
 			<key>hash2</key>
@@ -3864,6 +4029,62 @@
 			<key>hash2</key>
 			<data>
 			TxnCKNDoQe/wMo36ljB4ql+/8qOGZA/22/90S119o08=
+			</data>
+		</dict>
+		<key>TrialActiveVC.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n/qTu+2QlQ0m4n67kZdCte0faNb2B5POE+6He/hy6fg=
+			</data>
+		</dict>
+		<key>UNBangla-Bold.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ySgK7ema6+nDJRGhh4tBdulkZnR5CFf0GG6wHDB/KIs=
+			</data>
+		</dict>
+		<key>UNBangla-BoldItalic.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			nTtGOcavJrFg/jycNZQEWQ8ix6OELAz7ds+cJDOyVbg=
+			</data>
+		</dict>
+		<key>UNBangla-Regular.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PHAWyycbOmkOyQacQ4YJRgvGX+22w/GkmfZW4R6yggI=
+			</data>
+		</dict>
+		<key>UNBangla-RegularItalic.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			rLWl9ZzVlCfG3HgFdmo5//B0doAP4ClYQtgyW854wD8=
+			</data>
+		</dict>
+		<key>UNBangla-Thin.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			9FjL9c0QeMcTChsefftwHa3FFpK2VqTPNxw0XEg4gTM=
+			</data>
+		</dict>
+		<key>UNBangla-ThinItalic.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			qlYMWYVr8a08AYXS9GT0G55uLcrdb1vZoI3sWToKnuQ=
+			</data>
+		</dict>
+		<key>UNBanglaOutline-Bold.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0nkW4Q1xdH++tVt1GZ7R6B9xGa3FaAQb43TwtUILGGg=
 			</data>
 		</dict>
 		<key>UpcomingEventCell.nib</key>
@@ -4087,7 +4308,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QNjCRT/wmcc+5ULksQuZPHhklu7gmhfdyuhjxy2218w=
+			itxGgtBsmuJyeWd5I3REWpc8hZUh4BycL22PD4fIKSc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -4117,10 +4338,24 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jOurmcsjzMqX8HrbAG19vFWf7/hePyMPWrnCdIgpkw0=
+			7e4YtzG+4MfTdDvqI52HjjUEbiO9Jf+7wd+KbHIn0WE=
 			</data>
 			<key>optional</key>
 			<true/>
+		</dict>
+		<key>fasting.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XA8xw/rjjCsUTwF91UGYpez4ch1R/Tr+ghuCba3nSec=
+			</data>
+		</dict>
+		<key>iftar.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			V3+osT4/9Qx2bA/rkewQXShBvjy41UnrAiwYGYINxU8=
+			</data>
 		</dict>
 		<key>ijtemaLiveCell.nib</key>
 		<dict>
@@ -4211,6 +4446,13 @@
 			<key>hash2</key>
 			<data>
 			t6ZhHSRzWX+rocs3t/Gx/lf5q2ZOYSEekKopKAo7Z0M=
+			</data>
+		</dict>
+		<key>seheri.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			fmf1bYTrYbROIDW/p26FZN3fs+RTN9iH2c8Jb16rLPc=
 			</data>
 		</dict>
 		<key>weeklyLeaderBoardCell.nib</key>
